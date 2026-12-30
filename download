@@ -1,0 +1,15 @@
+# Local run logs / temporary files
+*.log
+*.tmp
+*.out
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python cache if helper scripts are added later
+__pycache__/
+*.pyc
